@@ -23,7 +23,7 @@ Goal: basic functional validation of b/e functions using Tabula Muris data and t
 1. Precondition: cellxgene built & installed.
 2. Load the Tabula Muris data set: `cellxgene --title 'T. Muris' scanpy directory-name/`
 3. Verify all metadata selectors display and have correct type/options:
-    * _need list of metadata and their type_
+    * *TODO:* _need list of metadata and their type_
     * ...
 4. Verify default graph display has expected layout.   _need screen shot of expected layout_
 5. Verify selection controls work as expected:
@@ -52,3 +52,23 @@ Goal: verify front-end UI compatibility with a given browser variant/version/pla
 4. Verify overall performance is reasonable/interactive
 5. Verify no errors on CLI or browser console
 
+
+## [End-to-end Functional Test](#e2e-functional-test)
+Goal: confirm end-to-end functional behavior is as expected.
+
+### ScanPy engine
+
+1. Basic data load and display
+    * ...
+2. Select & multi-select of metadata and coordinates
+    * ...
+3. Color by metadata
+    * ...
+4. Regraph / reset
+    * ...
+5. Differential expression: scatterplot, top-N genes, etc.
+    * ...
+6. Color by expression
+    * ...
+7. Arbitrary gene expression
+    * ...
