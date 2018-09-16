@@ -14,8 +14,9 @@ Goal: validate build, install and example demo correctness, per Getting Started 
 1. Clean clone of the cellxgene repo into a local directory
 2. Follow build & install instructions from the Getting Started guide
     * Confirm no build or install errors
-    * Confirm `cellxgene --help` functions correctly.
+    * Confirm `cellxgene --help` functions correctly
 3. Follow the example data set demo startup from Getting Started guide and confirm front-end data loads correctly
+4. Confirm all package (and other) version dependencies are correct and match 
 
 ### Tabula Muris 
 Goal: basic functional validation of b/e functions using Tabula Muris data and the scanpy engine.
